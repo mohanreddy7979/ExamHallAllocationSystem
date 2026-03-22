@@ -1,0 +1,15 @@
+2026-03-18 10:01:35.085549+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "ALLOCATIONS" not found (this database is empty); SQL statement:
+SELECT * FROM allocations [42104-240]
+2026-03-18 10:05:01.042759+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "ALLOCATIONS" not found (this database is empty); SQL statement:
+SELECT * FROM allocations [42104-240]
+2026-03-18 11:57:05.498063+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "ALLOCATIONS" not found (this database is empty); SQL statement:
+SELECT * FROM allocations [42104-240]
+2026-03-18 12:00:40.901072+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "ALLOCATIONS" not found (this database is empty); SQL statement:
+SELECT * FROM allocations [42104-240]
+2026-03-18 12:04:29.316876+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "ALLOCATIONS" not found (this database is empty); SQL statement:
+SELECT * FROM allocations [42104-240]
